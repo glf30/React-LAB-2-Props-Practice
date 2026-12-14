@@ -20,7 +20,7 @@ When the button is clicked, call a parent function passed as a prop that logs:
 ## Project 2: Menu App
 
 Build a simple restaurant-style menu that displays a list of items.  
-Each item should have a **name**, **price**, an **available** boolean, a **sale** boolean, and an **image** (a link), and a button add the item to your order (indicated by a console.log() or alert).
+Each item should have a **name**, **price**, an **available** boolean, a **sale** boolean, and an **image** (a link), and a button to add the item to your order (indicated by a console.log() or alert).
 
 ### Requirements
 - In your App.jsx create an array of at least 5 food items (name + price + id + available (boolean) + sale (boolean)).
