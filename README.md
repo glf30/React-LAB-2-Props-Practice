@@ -23,7 +23,7 @@ Build a simple restaurant-style menu that displays a list of items.
 Each item should have a **name**, **price**, an **available** boolean, a **sale** boolean, and an **image** (a link), and a button to add the item to your order (indicated by a console.log() or alert).
 
 ### Requirements
-- In your App.jsx create an array of at least 5 food items (name + price + id + available (boolean) + sale (boolean)).
+- In your App.jsx create an array of at least 5 food items (name + price + id + available (boolean) + sale (boolean) + image).
 - Create a `Menu` component to display each Food Item.
 - Pass the individual item as props to a `MenuItem` component.
 - Each `MenuItem` should display:
