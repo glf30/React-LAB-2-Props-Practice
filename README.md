@@ -4,7 +4,7 @@
 Create a simple music playlist app that displays songs and allows the user to “play” them (just a console message or alert is fine).
 
 ### Requirements
-- Create a SongList component that will take an array of 10 songs as props.
+- Create a SongList component that will take an array of 10 song objects as props.
 - Each song should have at least:
   - A title
   - An artist
